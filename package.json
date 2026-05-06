@@ -1,0 +1,17 @@
+{
+  "name": "morpho-tempo-sdk",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@morpho-org/blue-sdk": "^5.23.1",
+    "@morpho-org/morpho-sdk": "^1.1.0",
+    "viem": "^2.48.8"
+  }
+}
